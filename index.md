@@ -1,8 +1,8 @@
 # Privacy policy: Maple's Treasure Hunt
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
-Maple's Treasure Hunt is a game for everyone, including children. We keep things simple.
+Maple's Treasure Hunt is a game for ages 13 and up. We keep things simple.
 
 **What the game saves.** Your level, coins, outfits and settings are saved on your device. We do not receive them. If device backup is on, Google may include them in your own backup. There is no account, no chat, and we never ask for a name, email or photo.
 
